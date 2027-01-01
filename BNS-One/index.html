@@ -10,61 +10,134 @@
         body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; line-height: 1.7; color: #333; background: #fff; }
         h1 { color: #000; border-bottom: 1px solid #e9e9eb; padding-bottom: 10px; letter-spacing: -0.02em; }
         h2 { color: #111; margin-top: 1.8em; font-size: 1.22em; }
+        h3 { color: #111; margin-top: 1.4em; font-size: 1.05em; }
         .date { color: #666; font-size: 0.9em; }
         .notice { padding: 14px 16px; border-radius: 14px; background: #f2f6ff; color: #1a3768; }
         .footer { margin-top: 40px; font-size: 0.8em; color: #888; border-top: 1px solid #e9e9eb; padding-top: 20px; }
         a { color: #0a66d5; }
+        .lang-switch { position: absolute; top: 24px; right: 20px; }
+        .lang-switch button { font-family: inherit; font-size: 0.85em; padding: 6px 14px; border-radius: 999px; border: 1px solid #d1d1d6; background: #fff; color: #333; cursor: pointer; }
+        .lang-switch button:hover { background: #f2f2f7; }
+        html[lang="en"] [data-lang="zh"], html[lang="zh-CN"] [data-lang="en"] { display: none; }
+        @media (max-width: 600px) { .lang-switch { position: fixed; top: 12px; right: 12px; } .lang-switch button { padding: 5px 12px; } }
         @media (prefers-color-scheme: dark) {
             body { color: #e8e8ed; background: #000; }
-            h1, h2 { color: #fff; border-color: #363638; }
+            h1, h2, h3 { color: #fff; border-color: #363638; }
             .date, .footer { color: #9a9aa1; border-color: #363638; }
             .notice { background: #112444; color: #c8ddff; }
+            .lang-switch button { background: #1c1c1e; border-color: #3a3a3c; color: #e8e8ed; }
+            .lang-switch button:hover { background: #2c2c2e; }
         }
     </style>
 </head>
 <body>
-    <h1>隐私政策</h1>
-    <p class="date">生效日期：2026 年 9 月 22 日</p>
+    <div class="lang-switch">
+        <button type="button" onclick="toggleLang()">EN / 中文</button>
+    </div>
 
-    <p>BNS One（以下简称“本应用”）由 Erico 开发和运营。本政策说明本应用在提供课表、成长报告、校园服务与提醒功能时如何处理信息。</p>
+    <h1 data-lang="zh">隐私政策</h1>
+    <h1 data-lang="en">Privacy Policy</h1>
+    <p class="date" data-lang="zh">生效日期：2026 年 9 月 22 日（2026 年 12 月 31 日修订）</p>
+    <p class="date" data-lang="en">Effective date: September 22, 2026 (revised December 31, 2026)</p>
 
-    <p class="notice"><strong>摘要：</strong>本应用不会建立独立的用户画像、投放广告或出售个人信息。你登录学校服务后，本应用只会为向你展示校园数据、提供本地离线查看和提醒功能而处理必要信息。</p>
+    <p data-lang="zh">BNS One（以下简称“本应用”）由 Erico 开发和运营。本政策说明本应用在提供课表、学习任务、成长报告、校园服务、个人同步与提醒功能时如何处理信息。</p>
+    <p data-lang="en">BNS One ("this app") is developed and operated by Erico. This policy explains how the app handles information when providing timetable, study tasks, growth reports, campus services, personal sync and reminder features.</p>
 
-    <h2>1. 我们处理的信息</h2>
+    <p class="notice" data-lang="zh"><strong>摘要：</strong>本应用不会建立独立的用户画像、投放广告或出售个人信息。你登录学校服务后，本应用只会为向你展示校园数据、提供本地离线查看和提醒功能而处理必要信息。个人笔记与待办等记录由你选择保存在本机或你自己的 iCloud 中。</p>
+    <p class="notice" data-lang="en"><strong>Summary:</strong> This app does not build user profiles, serve ads, or sell personal information. After you sign in to your school service, the app processes only the information necessary to display campus data, provide offline access, and deliver reminders. Personal notes and to-dos are kept on your device or in your own iCloud, as you choose.</p>
+
+    <h2 data-lang="zh">1. 我们处理的信息</h2>
+    <h2 data-lang="en">1. Information We Process</h2>
     <ul>
-        <li><strong>登录与账户信息：</strong>你主动输入的账号、密码及用于维持登录状态的必要凭据，仅保存在设备的系统钥匙串中。</li>
-        <li><strong>校园数据：</strong>在你登录后，本应用会从你已选择并授权访问的学校服务中读取课表、课程班、待办、考勤请假、科目评估、成长报告及相关校园服务数据，以便在应用内展示。</li>
-        <li><strong>本地离线数据：</strong>为支持断网查看、切换已访问过的学期与学段，本应用会将已获取的校园数据保存在你的设备本地。你退出登录时，应用会清除该账户对应的本地校园数据与登录凭据。</li>
-        <li><strong>反馈信息：</strong>你选择在线反馈或邮件反馈时，提交内容由你自行决定。邮件反馈还会按你的邮件草稿附带应用版本、系统版本和设备型号，以帮助定位问题。</li>
+        <li data-lang="zh"><strong>登录与账户信息：</strong>你主动输入的账号、密码及用于维持登录状态的必要凭据，仅保存在设备的系统钥匙串中。</li>
+        <li data-lang="en"><strong>Sign-in and account information:</strong> The account and password you enter, and the credentials needed to keep you signed in, are stored only in the device Keychain.</li>
+        <li data-lang="zh"><strong>校园数据：</strong>在你登录后，本应用会从你已选择并授权访问的学校服务中读取课表、课程班、学习任务、待办、考勤请假、科目评估、成长报告及相关校园服务数据，以便在应用内展示。</li>
+        <li data-lang="en"><strong>School data:</strong> After you sign in, the app reads your timetable, class groups, study tasks, to-dos, attendance, subject evaluations, growth reports and related campus service data from the school services you have chosen and authorized, in order to display them in the app.</li>
+        <li data-lang="zh"><strong>本地数据：</strong>为支持断网查看、切换已访问过的学期与学段，本应用会将已获取的校园数据保存在你的设备本地。你退出登录时，应用会清除该账户对应的本地校园数据与登录凭据。</li>
+        <li data-lang="en"><strong>Local data:</strong> To support offline access and switching between previously visited terms and segments, the app stores obtained school data on your device. When you sign out, the app clears the school data and credentials for that account.</li>
+        <li data-lang="zh"><strong>个人记录（可选）：</strong>你创建的笔记、待办、提醒、标签、子任务与主题设置默认保存在设备本地。开启 iCloud 个人同步后，这些内容保存在你自己的 iCloud 空间中，仅在登录相同 Apple 账户与学校账号的设备间同步。照片、壁纸、学校记录与 AI 会话始终只保存在设备本地。</li>
+        <li data-lang="en"><strong>Personal records (optional):</strong> Notes, to-dos, reminders, tags, subtasks and appearance settings you create are stored on your device by default. When iCloud personal sync is enabled, they are stored in your own iCloud space and synced only among devices signed in with the same Apple account and school account. Photos, wallpapers, school records and AI conversations always remain on your device.</li>
+        <li data-lang="zh"><strong>反馈信息：</strong>你选择在线反馈或邮件反馈时，提交内容由你自行决定。邮件反馈还会按你的邮件草稿附带应用版本、系统版本和设备型号，以帮助定位问题。</li>
+        <li data-lang="en"><strong>Feedback:</strong> The content of online or email feedback is decided by you. Email feedback may also include the app version, system version and device model per your draft, to help locate issues.</li>
     </ul>
 
-    <h2>2. 信息如何使用与传输</h2>
-    <p>本应用仅将上述信息用于登录、同步与展示你的校园数据、生成本地通知、维持离线访问以及处理你主动提交的反馈。联网时，相关请求会直接发送至学校服务或你主动打开的服务；本应用不会将校园数据上传至任何广告或用户画像服务。</p>
+    <h2 data-lang="zh">2. 信息如何使用与传输</h2>
+    <h2 data-lang="en">2. How Information Is Used and Transferred</h2>
+    <p data-lang="zh">本应用仅将上述信息用于登录、展示与离线保存你的校园数据、生成本地通知、提供可选的个人同步以及处理你主动提交的反馈。联网时，相关请求会直接发送至学校服务或你主动打开的服务；本应用不会将校园数据提供给广告或用户画像服务。</p>
+    <p data-lang="en">The app uses the above information only to sign you in, display and store your school data offline, generate local notifications, provide optional personal sync, and handle feedback you submit. When connected, requests go directly to the school service or services you open. School data is never provided to advertising or profiling services.</p>
+    <p data-lang="zh">iCloud 个人同步使用 Apple 提供的 iCloud 服务，内容保存在你自己的 iCloud 账户中，Apple 对该数据的处理适用 Apple 的隐私政策。</p>
+    <p data-lang="en">iCloud personal sync uses Apple's iCloud service. Content is stored in your own iCloud account, and Apple's handling of that data is subject to Apple's privacy policy.</p>
 
-    <h2>3. 本地通知与强提醒</h2>
-    <p>在你授予通知权限后，本应用会在设备本地安排课程、待办、考勤或评估相关提醒。若你主动开启强提醒功能，系统会要求相应权限，以便在课程临近时提供更醒目的提醒。通知内容由设备本地生成，不需要接入推送服务器。</p>
+    <h2 data-lang="zh">3. 本地通知与提醒</h2>
+    <h2 data-lang="en">3. Local Notifications and Reminders</h2>
+    <p data-lang="zh">在你授予通知权限后，本应用会在设备本地安排课程、待办、考勤或评估相关提醒。若你主动开启强提醒功能，系统会要求相应权限，以便在课程临近时提供更醒目的提醒。通知内容由设备本地生成，不需要接入推送服务器。</p>
+    <p data-lang="en">With your permission, the app schedules class, to-do, attendance and evaluation reminders locally on your device. If you turn on urgent reminders, the system asks for the corresponding permission so reminders near class time stand out. Notifications are generated locally and no push server is involved.</p>
 
-    <h3>可选系统日历导出</h3>
-    <p>系统日历导出为可选功能：你主动授权后，本应用会将所选课表的课程名称、时间、教室、老师和备注写入独立的“BNS One 课表”日历。完整日历权限用于批量添加、更新和删除本应用导出的课程；应用不会修改你自行创建的日历事件，也不会将其他日历内容发送至学校或开发者服务器。系统日历可根据你设置的账户将导出课程同步至 iCloud 或其他日历服务。你可以在应用中批量删除导出课程，或在系统设置中关闭日历权限；退出登录不会自动删除已经写入系统日历的课程。</p>
-    <h2>4. 校园网页服务</h2>
-    <p>部分校园模块会在应用内打开学校提供的网页服务。这些网页由相应学校服务运营方负责，其登录状态、Cookie 和隐私处理受其自身规则约束。请在使用前阅读相关服务的隐私说明。</p>
+    <h3 data-lang="zh">可选系统日历导出</h3>
+    <h3 data-lang="en">Optional Calendar Export</h3>
+    <p data-lang="zh">系统日历导出为可选功能：你主动授权后，本应用会将所选课表的课程名称、时间、教室、老师和备注写入独立的“BNS One 课表”日历。完整日历权限用于批量添加、更新和删除本应用导出的课程；应用不会修改你自行创建的日历事件，也不会将其他日历内容发送至学校或开发者服务器。系统日历可根据你设置的账户将导出课程同步至 iCloud 或其他日历服务。你可以在应用中批量删除导出课程，或在系统设置中关闭日历权限；退出登录不会自动删除已经写入系统日历的课程。</p>
+    <p data-lang="en">Calendar export is optional: with your authorization, the app writes course names, times, rooms, teachers and notes from the selected timetable into a dedicated "BNS One Timetable" calendar. Full calendar access is used to add, update and remove courses exported by the app; the app does not modify events you created yourself, nor send other calendar content to school or developer servers. Your calendar account may sync exported courses to iCloud or other calendar services. You can remove exported courses in bulk in the app or turn off calendar access in system settings; signing out does not delete courses already written to the calendar.</p>
 
-    <h2>5. 第三方服务</h2>
-    <p>本应用不集成广告、行为分析或跨应用追踪工具。为检查新版本，应用会访问版本信息服务；当你主动选择在线反馈时，应用会打开反馈服务页面。上述服务仅在相关功能被使用时连接。</p>
+    <h2 data-lang="zh">4. 校园网页服务</h2>
+    <h2 data-lang="en">4. Campus Web Services</h2>
+    <p data-lang="zh">部分校园模块会在应用内打开学校提供的网页服务。这些网页由相应学校服务运营方负责，其登录状态、Cookie 和隐私处理受其自身规则约束。请在使用前阅读相关服务的隐私说明。</p>
+    <p data-lang="en">Some campus modules open web services provided by your school within the app. Those pages are operated by the respective school service, whose own rules govern sign-in state, cookies and privacy. Please read their privacy notices before use.</p>
 
-    <h2>6. 你的选择与控制</h2>
+    <h2 data-lang="zh">5. 可选在线功能</h2>
+    <h2 data-lang="en">5. Optional Online Features</h2>
+    <p data-lang="zh">本应用不集成广告、行为分析或跨应用追踪工具。为检查新版本，应用会访问版本信息服务；当你主动选择在线反馈时，应用会打开反馈服务页面。上述服务仅在相关功能被使用时连接。</p>
+    <p data-lang="en">The app does not include ads, analytics or cross-app tracking. To check for new versions, the app accesses a version information service; when you choose online feedback, the app opens the feedback page. These services are contacted only when the related features are used.</p>
+    <p data-lang="zh">以下功能默认关闭，需你单独授权，并可随时关闭：</p>
+    <p data-lang="en">The following features are off by default, require your separate authorization, and can be turned off at any time:</p>
     <ul>
-        <li>你可以不登录，以访客模式浏览应用界面；访客模式不会加载校园数据。</li>
-        <li>你可以在系统设置中关闭通知或强提醒权限。</li>
-        <li>你可以在应用内退出登录，以清除当前账户保存在设备上的登录凭据和校园数据。</li>
+        <li data-lang="zh"><strong>在线 AI 助手：</strong>开启后会先说明服务提供方、数据处理地区和保存期限。经你同意后，仅将你输入的问题与所选资料用于生成回答；未授权时，使用手册查询与图片文字识别仍在本机完成，内容不离开设备。</li>
+        <li data-lang="en"><strong>Online AI assistant:</strong> When enabled, the service provider, data processing region and retention period are explained first. With your consent, only your question and the materials you select are used to generate an answer. Without authorization, handbook lookup and on-image text recognition stay on-device and nothing leaves your device.</li>
+        <li data-lang="zh"><strong>变更提醒：</strong>开启后，当你在应用内选择的校园记录出现新变化时，通过系统通知提醒你。</li>
+        <li data-lang="en"><strong>Change alerts:</strong> When enabled, you are notified via system notifications when campus records you selected in the app change.</li>
     </ul>
 
-    <h2>7. 未成年人保护</h2>
-    <p>本应用面向学校用户使用。未成年人应在监护人或学校的指导下使用本应用及相关学校服务。</p>
+    <h2 data-lang="zh">6. 你的选择与控制</h2>
+    <h2 data-lang="en">6. Your Choices and Controls</h2>
+    <ul>
+        <li data-lang="zh">你可以不登录，以访客模式浏览应用界面；访客模式不会加载校园数据。</li>
+        <li data-lang="en">You can browse the app as a guest without signing in; guest mode loads no school data.</li>
+        <li data-lang="zh">你可以选择仅使用基础功能：校园服务、离线查看与本机提醒保持可用，iCloud 个人同步、在线 AI 与变更提醒保持关闭。</li>
+        <li data-lang="en">You can choose basic mode: campus services, offline access and on-device reminders remain available, while iCloud sync, online AI and change alerts stay off.</li>
+        <li data-lang="zh">你可以在系统设置中关闭通知或强提醒权限。</li>
+        <li data-lang="en">You can turn off notification or urgent-reminder permissions in system settings.</li>
+        <li data-lang="zh">你可以随时在应用内开启或关闭 iCloud 个人同步；关闭同步不会删除已有副本。</li>
+        <li data-lang="en">You can enable or disable iCloud personal sync at any time; turning sync off does not delete existing copies.</li>
+        <li data-lang="zh">你可以在应用内退出登录，以清除当前账户保存在设备上的登录凭据和校园数据。</li>
+        <li data-lang="en">You can sign out in the app to clear the credentials and school data stored on the device for that account.</li>
+    </ul>
 
-    <h2>8. 政策更新与联系我们</h2>
-    <p>当本政策发生实质变化时，我们会在本页面更新生效日期。若你对本政策有疑问，或希望反馈隐私相关问题，请发送邮件至 <a href="mailto:report@epoxn.com">report@epoxn.com</a>。</p>
+    <h2 data-lang="zh">7. 未成年人保护</h2>
+    <h2 data-lang="en">7. Protection of Minors</h2>
+    <p data-lang="zh">本应用面向学校用户使用。未成年人应在监护人或学校的指导下使用本应用及相关学校服务。</p>
+    <p data-lang="en">This app is intended for school users. Minors should use this app and related school services under the guidance of a guardian or their school.</p>
+
+    <h2 data-lang="zh">8. 政策更新与联系我们</h2>
+    <h2 data-lang="en">8. Policy Updates and Contact</h2>
+    <p data-lang="zh">当本政策发生实质变化时，我们会在本页面更新生效日期。若你对本政策有疑问，或希望反馈隐私相关问题，请发送邮件至 <a href="mailto:report@epoxn.com">report@epoxn.com</a>。</p>
+    <p data-lang="en">When this policy materially changes, we will update the effective date on this page. For questions about this policy or privacy matters, email <a href="mailto:report@epoxn.com">report@epoxn.com</a>.</p>
 
     <div class="footer">Copyright © 2026 Erico. All Rights Reserved.</div>
+
+    <script>
+    (function () {
+        var saved = null;
+        try { saved = localStorage.getItem('bns-lang'); } catch (e) {}
+        var nav = (navigator.languages && navigator.languages[0]) || navigator.language || 'zh-CN';
+        var auto = /^en/i.test(nav) ? 'en' : 'zh-CN';
+        var lang = saved || auto;
+        document.documentElement.lang = lang;
+        function toggleLang() {
+            lang = (document.documentElement.lang === 'en') ? 'zh-CN' : 'en';
+            document.documentElement.lang = lang;
+            try { localStorage.setItem('bns-lang', lang); } catch (e) {}
+        }
+        window.toggleLang = toggleLang;
+    })();
+    </script>
 </body>
 </html>
